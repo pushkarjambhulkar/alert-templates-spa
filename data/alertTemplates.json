@@ -1,0 +1,416 @@
+{
+  "alertTemplates": [
+    {"id": 1, "name": "*** System Test", "folder": "System Default", "updatedOn": "04/14/2023 18:03:03", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": false},
+    {"id": 2, "name": "11 Bilingual New Template", "folder": "System Default", "updatedOn": "09/08/2021 01:46:59", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 3, "name": "Alert at Weekly Basis to the Organization", "folder": "System Default", "updatedOn": "03/11/2013 17:26:31", "nextOccurrence": "", "availableForQuickPublish": false, "availableForMobilePublishing": true},
+    {"id": 4, "name": "Alert all users", "folder": "System Default", "updatedOn": "08/17/2022 16:55:43", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 5, "name": "Alert Template Manisha", "folder": "test", "updatedOn": "07/26/2022 01:35:55", "nextOccurrence": "04/17/2022 01:23:00", "availableForQuickPublish": true, "availableForMobilePublishing": false},
+    {"id": 6, "name": "Alert Template Manisha", "folder": "test", "updatedOn": "07/26/2022 01:35:53", "nextOccurrence": "11/30/2012 01:23:00", "availableForQuickPublish": false, "availableForMobilePublishing": false},
+    {"id": 7, "name": "Connection Invitation", "folder": "System Default", "updatedOn": "10/10/2014 17:41:53", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 8, "name": "Exec/Co- Alert all users", "folder": "System Default", "updatedOn": "08/15/2017 17:35:33", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 9, "name": "External Event Template", "folder": "System Default", "updatedOn": "02/26/2027 14:24:34", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": false},
+    {"id": 10, "name": "HPAC COC to COC Alert Template", "folder": "System Default", "updatedOn": "11/08/2017 20:47:52", "nextOccurrence": "", "availableForQuickPublish": false, "availableForMobilePublishing": true},
+    {"id": 11, "name": "Incoming Connect Alert", "folder": "System Default", "updatedOn": "04/15/2023 18:02:50", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 12, "name": "Send Alert to AcHoc Connect Organization", "folder": "System Default", "updatedOn": "07/13/2016 01:58:34", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": false},
+    {"id": 13, "name": "Send Alert based on Escalation Logic", "folder": "System Default", "updatedOn": "03/26/2016 01:23:44", "nextOccurrence": "", "availableForQuickPublish": false, "availableForMobilePublishing": true},
+    {"id": 14, "name": "Send Emergency Alert to all users", "folder": "System Default", "updatedOn": "08/30/2015 05:05:29", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 15, "name": "Test 1 import Functionality", "folder": "System Default", "updatedOn": "03/08/2022 01:54:07", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 16, "name": "Test 2 import Functionality", "folder": "System Default", "updatedOn": "03/08/2022 01:47:54", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": false},
+    {"id": 17, "name": "Test Alert", "folder": "System Default", "updatedOn": "10/10/2014 17:41:53", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 18, "name": "Ukraine flash Alert", "folder": "System Default", "updatedOn": "02/25/2022 01:47:31", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 19, "name": "**New Template - Configuration", "folder": "System Default", "updatedOn": "09/08/2021 01:57:35", "nextOccurrence": "", "availableForQuickPublish": false, "availableForMobilePublishing": false},
+    {"id": 20, "name": "***New Template - Configuration UI", "folder": "System Default", "updatedOn": "09/08/2021 04:09:18", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true},
+    {"id": 21, "name": "Overdue Task Alert", "folder": "System Default", "updatedOn": "12/15/2021 09:30:22", "nextOccurrence": "", "availableForQuickPublish": true, "availableForMobilePublishing": true}
+  ],
+  "templateDetails": {
+    "1": {
+      "id": 1,
+      "name": "*** System Test",
+      "description": "System test template for testing purposes",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Safety",
+        "type": "Safety",
+        "title": "System Test Alert",
+        "body": "This is a system test alert message"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Acknowledge", "passcode": "100", "callBridge": false}
+      ],
+      "moreInfoLink": ""
+    },
+    "2": {
+      "id": 2,
+      "name": "11 Bilingual New Template",
+      "description": "Bilingual template supporting multiple languages",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Bilingual Notification",
+        "body": "This template supports bilingual content"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "3": {
+      "id": 3,
+      "name": "Alert at Weekly Basis to the Organization",
+      "description": "Weekly organizational alert template",
+      "folder": "System Default",
+      "availableForQuickPublish": false,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Weekly Organization Update",
+        "body": "Weekly organizational announcement"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Read", "passcode": "200", "callBridge": false}
+      ],
+      "moreInfoLink": ""
+    },
+    "4": {
+      "id": 4,
+      "name": "Alert all users",
+      "description": "Send alert to all registered users",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "Alert to All Users",
+        "body": "Important message for all users"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Confirm", "passcode": "300", "callBridge": true},
+        {"id": 2, "name": "Decline", "passcode": "301", "callBridge": false}
+      ],
+      "moreInfoLink": "https://example.com/alert-info"
+    },
+    "5": {
+      "id": 5,
+      "name": "Alert Template Manisha",
+      "description": "Custom template created by Manisha",
+      "folder": "test",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Safety",
+        "type": "Safety",
+        "title": "Manisha's Alert Template",
+        "body": "Custom alert content"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "6": {
+      "id": 6,
+      "name": "Alert Template Manisha",
+      "description": "Duplicate template for testing",
+      "folder": "test",
+      "availableForQuickPublish": false,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Safety",
+        "type": "Safety",
+        "title": "Test Template 2",
+        "body": "Second test template"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "7": {
+      "id": 7,
+      "name": "Connection Invitation",
+      "description": "Template for connection invitations",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Connection Invitation",
+        "body": "You have received a connection invitation"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Accept", "passcode": "400", "callBridge": false},
+        {"id": 2, "name": "Reject", "passcode": "401", "callBridge": false}
+      ],
+      "moreInfoLink": ""
+    },
+    "8": {
+      "id": 8,
+      "name": "Exec/Co- Alert all users",
+      "description": "Executive communication to all users",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "Executive Alert",
+        "body": "Important executive announcement"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Acknowledged", "passcode": "500", "callBridge": true}
+      ],
+      "moreInfoLink": ""
+    },
+    "9": {
+      "id": 9,
+      "name": "External Event Template",
+      "description": "Template for external events",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "External Event Notification",
+        "body": "External event details"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": "https://example.com/events"
+    },
+    "10": {
+      "id": 10,
+      "name": "HPAC COC to COC Alert Template",
+      "description": "HPAC Center Operations Center alert",
+      "folder": "System Default",
+      "availableForQuickPublish": false,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Safety",
+        "type": "Emergency",
+        "title": "HPAC COC Alert",
+        "body": "Center Operations Center notification"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Status Update", "passcode": "600", "callBridge": true}
+      ],
+      "moreInfoLink": ""
+    },
+    "11": {
+      "id": 11,
+      "name": "Incoming Connect Alert",
+      "description": "Alert for incoming connections",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Incoming Connection",
+        "body": "New connection request received"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "12": {
+      "id": 12,
+      "name": "Send Alert to AcHoc Connect Organization",
+      "description": "Alert template for AcHoc Connect",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "AcHoc Connect Alert",
+        "body": "Organization-wide alert message"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Respond", "passcode": "700", "callBridge": true}
+      ],
+      "moreInfoLink": ""
+    },
+    "13": {
+      "id": 13,
+      "name": "Send Alert based on Escalation Logic",
+      "description": "Escalation-based alert template",
+      "folder": "System Default",
+      "availableForQuickPublish": false,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "Escalation Alert",
+        "body": "Alert escalated based on defined logic"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Level 1", "passcode": "800", "callBridge": false},
+        {"id": 2, "name": "Level 2", "passcode": "801", "callBridge": true}
+      ],
+      "moreInfoLink": ""
+    },
+    "14": {
+      "id": 14,
+      "name": "Send Emergency Alert to all users",
+      "description": "Emergency broadcast to all users",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "EMERGENCY ALERT",
+        "body": "Critical emergency notification for all users"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Safe", "passcode": "900", "callBridge": true},
+        {"id": 2, "name": "Need Help", "passcode": "911", "callBridge": true}
+      ],
+      "moreInfoLink": "https://emergency.example.com"
+    },
+    "15": {
+      "id": 15,
+      "name": "Test 1 import Functionality",
+      "description": "Single value",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Safety",
+        "type": "Safety",
+        "title": "Home TeleGraphics[~HG]",
+        "body": "Home Body[[~HB1]][[@organization]][[@organizationID]][[@userID]]"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Option 1", "passcode": "124556", "callBridge": true},
+        {"id": 2, "name": "Option 2", "passcode": "56", "callBridge": false}
+      ],
+      "moreInfoLink": "https://va2016qa.ahconnect.com:8443/vw-server/GlobalManager"
+    },
+    "16": {
+      "id": 16,
+      "name": "Test 2 import Functionality",
+      "description": "Test 2 description",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Warning",
+        "type": "Warning",
+        "title": "Test 2 Title",
+        "body": "Test 2 Body"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "17": {
+      "id": 17,
+      "name": "Test Alert",
+      "description": "General test alert template",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Test Alert",
+        "body": "This is a test alert message"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "18": {
+      "id": 18,
+      "name": "Ukraine flash Alert",
+      "description": "Flash alert for Ukraine situation",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "Emergency",
+        "title": "Ukraine Flash Alert",
+        "body": "Important updates regarding Ukraine situation"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Received", "passcode": "1000", "callBridge": false}
+      ],
+      "moreInfoLink": "https://example.com/ukraine-updates"
+    },
+    "19": {
+      "id": 19,
+      "name": "**New Template - Configuration",
+      "description": "Configuration template",
+      "folder": "System Default",
+      "availableForQuickPublish": false,
+      "availableForMobilePublishing": false,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "Configuration Template",
+        "body": "Template configuration details"
+      },
+      "responseOptions": "Standard Response Options",
+      "options": [],
+      "moreInfoLink": ""
+    },
+    "20": {
+      "id": 20,
+      "name": "***New Template - Configuration UI",
+      "description": "UI configuration template",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Info",
+        "type": "General",
+        "title": "UI Configuration",
+        "body": "User interface configuration template"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Apply", "passcode": "1100", "callBridge": false}
+      ],
+      "moreInfoLink": ""
+    },
+    "21": {
+      "id": 21,
+      "name": "Overdue Task Alert",
+      "description": "Alert for overdue tasks",
+      "folder": "System Default",
+      "availableForQuickPublish": true,
+      "availableForMobilePublishing": true,
+      "content": {
+        "severity": "Warning",
+        "type": "General",
+        "title": "Overdue Task Notification",
+        "body": "You have overdue tasks that require attention"
+      },
+      "responseOptions": "Custom Response Options",
+      "options": [
+        {"id": 1, "name": "Mark Complete", "passcode": "1200", "callBridge": false},
+        {"id": 2, "name": "Snooze", "passcode": "1201", "callBridge": false}
+      ],
+      "moreInfoLink": ""
+    }
+  }
+}

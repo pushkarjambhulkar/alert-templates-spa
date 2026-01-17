@@ -1,0 +1,147 @@
+<!-- Alert Details Template -->
+<div id="alert-details-view">
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">Alert Templates > <span data-bind="text: templateDetails().name()"></span></h1>
+        <div class="header-actions">
+            <button class="btn" data-bind="click: cancel">Cancel</button>
+            <button class="btn btn-primary" data-bind="click: save">Save</button>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-container">
+        <ul class="breadcrumb">
+            <li>
+                <a href="#" data-bind="click: cancel">Alert Templates</a>
+            </li>
+            <li>
+                <span class="active" data-bind="text: templateDetails().name()"></span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="details-container">
+        <!-- Alert Template Section -->
+        <div class="form-section">
+            <div class="form-section-header">Alert Template</div>
+            <div class="form-section-body">
+                <div class="form-row">
+                    <label class="form-label">Name *</label>
+                    <div class="form-value">
+                        <input type="text" data-bind="value: templateDetails().name" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Description</label>
+                    <div class="form-value">
+                        <textarea data-bind="value: templateDetails().description"></textarea>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Folder</label>
+                    <div class="form-value">
+                        <select data-bind="value: templateDetails().folder">
+                            <option value="System Default">System Default</option>
+                            <option value="test">test</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Available for Quick Publish</label>
+                    <div class="form-value">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="quickPublish" data-bind="checked: templateDetails().availableForQuickPublish" />
+                            <label for="quickPublish">Yes</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Available for mobile publishing</label>
+                    <div class="form-value">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="mobilePublish" data-bind="checked: templateDetails().availableForMobilePublishing" />
+                            <label for="mobilePublish">Yes</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="form-section">
+            <div class="form-section-header">Content</div>
+            <div class="form-section-body">
+                <div class="form-row">
+                    <label class="form-label">Severity</label>
+                    <div class="form-value">
+                        <select data-bind="value: templateDetails().content.severity">
+                            <option value="Safety">Safety</option>
+                            <option value="Warning">Warning</option>
+                            <option value="Info">Info</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Type</label>
+                    <div class="form-value">
+                        <select data-bind="value: templateDetails().content.type">
+                            <option value="Safety">Safety</option>
+                            <option value="Emergency">Emergency</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Title *</label>
+                    <div class="form-value">
+                        <input type="text" data-bind="value: templateDetails().content.title" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label class="form-label">Body</label>
+                    <div class="form-value">
+                        <textarea data-bind="value: templateDetails().content.body"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Response Options Section -->
+        <div class="form-section">
+            <div class="form-section-header">Response Options</div>
+            <div class="form-section-body">
+                <table class="response-options-table">
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox" /></th>
+                            <th>Option #</th>
+                            <th>Passcode</th>
+                            <th>Call Bridge</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: templateDetails().options">
+                        <tr>
+                            <td><input type="checkbox" /></td>
+                            <td><input type="text" data-bind="value: name" /></td>
+                            <td><input type="text" data-bind="value: passcode" /></td>
+                            <td><input type="checkbox" data-bind="checked: callBridge" /></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- More Info Link Section -->
+        <div class="form-section">
+            <div class="form-section-header">More Info Link</div>
+            <div class="form-section-body">
+                <div class="form-row">
+                    <label class="form-label"></label>
+                    <div class="form-value">
+                        <input type="text" data-bind="value: templateDetails().moreInfoLink" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

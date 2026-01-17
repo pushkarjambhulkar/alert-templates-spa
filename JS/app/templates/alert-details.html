@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert Templates</title>
+
+    <!-- Kendo UI CSS -->
+    <link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.1.117/styles/kendo.common.min.css" />
+    <link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.1.117/styles/kendo.default.min.css" />
+
+    <!-- Custom App CSS -->
+    <link href="css/app.css" rel="stylesheet" />
+</head>
+
+<body>
+<div id="app-container">
+
+    <div id="main-content" data-bind="if: currentView">
+
+        <!-- ================= ALERT LIST ================= -->
+        <!-- ko if: currentView() === 'alert-list' -->
+        <div data-bind="with: $root.listViewModel">
+
+            <div id="alert-list-view">
+                <div class="page-header">
+                    <h1 class="page-title">Alert Templates</h1>
+                    <div class="header-actions">
+                        <button class="btn">Manage Actions</button>
+                        <button class="btn btn-primary">New</button>
+                    </div>
+                </div>
+
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text"
+                               placeholder="Alert Template Name"
+                               data-bind="value: searchQuery, valueUpdate: 'input'">
+                        <a href="#" class="search-link"
+                           data-bind="click: toggleAdvancedSearch">Advanced</a>
+                    </div>
+
+                    <div class="search-meta">
+                        <span data-bind="text: gridResultsText"></span>
+                        <span class="text-muted" data-bind="text: selectedCountText"></span>
+                        <a href="#"
+                           class="search-link"
+                           data-bind="click: clearAll, visible: hasSelections"
+                           style="margin-left:20px">Clear All</a>
+                    </div>
+                </div>
+
+                <div class="grid-container">
+                    <div id="alertGrid"></div>
+                </div>
+            </div>
+
+        </div>
+        <!-- /ko -->
+
+
+        <!-- ================= ALERT DETAILS ================= -->
+        <!-- ko if: currentView() === 'alert-details' -->
+        <div data-bind="with: $root.detailsViewModel">
+
+            <div id="alert-details-view">
+
+                <!-- Breadcrumb -->
+                <div class="breadcrumb-container">
+                    <ul class="breadcrumb">
+                        <li><a href="#" data-bind="click: cancel">Alert Templates</a></li>
+                        <li><span class="active" data-bind="text: name"></span></li>
+                    </ul>
+                </div>
+
+                <!-- Header -->
+                <div class="page-header">
+                    <div class="header-actions">
+                        <button class="btn" data-bind="click: cancel">Cancel</button>
+                        <button class="btn btn-primary" data-bind="click: save">Save</button>
+                    </div>
+                </div>
+
+                <div class="details-container">
+
+                    <!-- ===== Template Info ===== -->
+                    <div class="form-section">
+                        <div class="form-section-header">Alert Template</div>
+                        <div class="form-section-body">
+
+                            <div class="form-row">
+                                <label class="form-label">Name *</label>
+                                <div class="form-value">
+                                    <input type="text" data-bind="value: name">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Description</label>
+                                <div class="form-value">
+                                    <textarea data-bind="value: description"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Folder</label>
+                                <div class="form-value">
+                                    <select data-bind="value: folder">
+                                        <option value="System Default">System Default</option>
+                                        <option value="test">test</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Available for Quick Publish</label>
+                                <div class="form-value">
+                                    <input type="checkbox"
+                                           data-bind="checked: availableForQuickPublish"> Yes
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Available for Mobile Publishing</label>
+                                <div class="form-value">
+                                    <input type="checkbox"
+                                           data-bind="checked: availableForMobilePublishing">
+                                    Yes, make this alert template ready to publish
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- ===== Content ===== -->
+                    <div class="form-section">
+                        <div class="form-section-header">Content</div>
+                        <div class="form-section-body">
+
+                            <div class="form-row">
+                                <label class="form-label">Severity</label>
+                                <div class="form-value">
+                                    <select data-bind="value: severity">
+                                        <option value="Safety">Safety</option>
+                                        <option value="Warning">Warning</option>
+                                        <option value="Info">Info</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Type</label>
+                                <div class="form-value">
+                                    <select data-bind="value: type">
+                                        <option value="Safety">Safety</option>
+                                        <option value="Emergency">Emergency</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Title *</label>
+                                <div class="form-value">
+                                    <input type="text" data-bind="value: title">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <label class="form-label">Body</label>
+                                <div class="form-value">
+                                    <textarea data-bind="value: body"></textarea>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- /ko -->
+
+    </div>
+</div>
+
+<!-- RequireJS bootstrap -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js"
+        data-main="require-config"></script>
+
+</body>
+</html>
